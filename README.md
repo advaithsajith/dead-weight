@@ -19,3 +19,6 @@ The title screen counts endings found. The last ending is saved as `hw.dead.endi
 
 ## Test hooks
 `HW.dbg.begin()`, `HW.dbg.go(step 0-5)`, `HW.dbg.startLine()`, `HW.dbg.tp(tx, tz, yaw)`, `HW.dbg.setNV(bool)`, `HW.dbg.state()`, `HW.step(seconds)`. Set `HW.dbg.S.nolock = true` where pointer lock is unavailable. Run `python tools/bump.py` after editing js; `tools/make_html.py` regenerates `index.html` from Live Weight's.
+
+## Windows download
+`DeadWeight-win64.exe` on the [releases page](https://github.com/advaithsajith/dead-weight/releases) runs the same game in its own window. It needs Microsoft Edge or Chrome, installs nothing, and is not code-signed, so Windows SmartScreen will ask before the first run.
